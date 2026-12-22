@@ -48,6 +48,13 @@ A medição fica nos composables, e os componentes só recebem dados e emitem ev
 
 Construí a primeira versão completa: a interface, a API em Go, o banco e os relatórios. A equipe web me orientou na arquitetura, no padrão de código e na infraestrutura.
 
+## Equipe
+
+- **Cecília Russano:** desenvolvimento da primeira versão
+- **Gabriel Rosa:** criação do repositório. Depois desta versão, também ajustou o código ao padrão da equipe e atualizou as dependências no projeto interno
+
+O histórico interno de commits não foi publicado, por isso estas contribuições não aparecem na lista de commits.
+
 ## O que aprendi
 
 - Organizar uma API em Go separando rotas, controllers e regras
