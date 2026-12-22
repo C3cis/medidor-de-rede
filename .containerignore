@@ -1,0 +1,26 @@
+# Nuxt/Go dev/build outputs
+.output
+.vscode
+.data
+.nuxt
+.nitro
+.cache
+cache
+tmp
+dist
+
+# Node dependencies
+node_modules
+
+# Misc
+.DS_Store
+.fleet
+.idea
+.vscode
+.claude
+.skills
+
+# Local env files
+.env
+.env.*
+!.env.example

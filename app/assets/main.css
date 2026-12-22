@@ -1,0 +1,89 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-page: #0b1220;
+  --color-surface: #0f182b;
+  --color-raised: #121c30;
+  --color-track: #1c2840;
+  --color-line: #22304a;
+  --color-line-strong: #2b3850;
+  --color-tick: #5a6a88;
+  --color-active: #1a2a4a;
+
+  --color-ink: #eef2f8;
+  --color-soft: #a9b4c4;
+  --color-muted: #8e9aad;
+  --color-menu: #c9d1dc;
+
+  --color-download: #4c86f5;
+  --color-download-soft: #8db4ff;
+  --color-upload: #f5a35c;
+
+  --color-good: #3fa66b;
+  --color-good-soft: #7fd3a2;
+  --color-warn: #f5c16c;
+  --color-bad: #f28b82;
+  --color-good-bg: #173a2a;
+  --color-warn-bg: #3d2e12;
+  --color-warn-box: #2a2213;
+}
+
+body {
+  @apply bg-page font-sans text-ink antialiased;
+}
+
+/* Relatório em PDF: tema claro, para não imprimir fundo escuro. */
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  :root {
+    --color-page: #fff;
+    --color-surface: #fff;
+    --color-raised: #f3f5f9;
+    --color-track: #e3e8f0;
+    --color-line: #d5dce7;
+    --color-line-strong: #c3ccda;
+    --color-tick: #8e9aad;
+    --color-active: #e8eefb;
+
+    --color-ink: #111827;
+    --color-soft: #3b4658;
+    --color-muted: #5b6678;
+    --color-menu: #3b4658;
+
+    --color-download: #2f6fe0;
+    --color-download-soft: #2f6fe0;
+    --color-upload: #d97b2b;
+
+    --color-good: #2f8a56;
+    --color-good-soft: #2f8a56;
+    --color-warn: #a66d00;
+    --color-bad: #c9453b;
+    --color-good-bg: #e3f4ea;
+    --color-warn-bg: #fbefd6;
+    --color-warn-box: #fbefd6;
+  }
+
+  * {
+    print-color-adjust: exact;
+  }
+
+  section,
+  table tr {
+    break-inside: avoid;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+}

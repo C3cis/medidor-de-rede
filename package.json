@@ -1,0 +1,49 @@
+{
+  "name": "speed",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "nuxt prepare",
+    "app:dev": "nuxt dev",
+    "app:build": "nuxt build",
+    "api:dev": "cd api && ~/go/bin/air",
+    "dev": "concurrently -n APP,API -c green,blue \"bun app:dev\" \"bun api:dev\"",
+    "fmt": "oxfmt --check",
+    "fmt:fix": "oxfmt",
+    "lint": "oxlint --type-aware",
+    "lint:fix": "oxlint --type-aware --fix",
+    "typecheck": "nuxi typecheck --checker=golar",
+    "golint": "cd api && golangci-lint run",
+    "golint:fix": "cd api && golangci-lint run --fix",
+    "prerelease": "bun run fmt && bun run lint && bun run typecheck && bun run golint",
+    "prerelease:fix": "bun run fmt:fix && bun run lint:fix && bun run typecheck && bun run golint:fix"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.163",
+    "@nuxt/a11y": "^1.0.0-alpha.1",
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxt/hints": "^1.1.6",
+    "@nuxt/icon": "^2.6.4",
+    "@nuxt/scripts": "^1.3.15",
+    "@nuxtjs/seo": "^6.1.0",
+    "@sentry/nuxt": "^11.23.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vueuse/nuxt": "^15.1.0",
+    "nuxt": "^4.7.1",
+    "nuxt-security": "^2.7.0",
+    "reka-ui": "^2.12.0",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
+  },
+  "devDependencies": {
+    "@dethdkn/ox-config": "^1.0.26",
+    "@golar/vue": "^0.1.11",
+    "@types/bun": "^1.4.5",
+    "concurrently": "^10.1.0",
+    "golar": "^0.1.11",
+    "typescript": "^7.0.2"
+  },
+  "packageManager": "bun@1.4.2"
+}

@@ -1,0 +1,47 @@
+version: '2'
+
+linters:
+  default: all
+  disable:
+    - cyclop
+    - depguard
+    - dupl
+    - err113
+    - exhaustruct
+    - exhaustruct_v5
+    - goconst
+    - gomodguard
+    - misspell
+    - mnd
+    - varnamelen
+    - wrapcheck
+    - wsl
+  settings:
+    funlen:
+      lines: 200
+      statements: 120
+    revive:
+      rules:
+        - name: exported
+          disabled: true
+        - name: package-comments
+          disabled: true
+  exclusions:
+    rules:
+      - path: (^|.*[\\/])(mongo|redis)[\\/]
+        linters:
+          - tagliatelle
+        text: "json\\(camel\\): got '_id' want 'id'"
+
+formatters:
+  enable:
+    - gofumpt
+    - goimports
+  settings:
+    gofumpt:
+      module-path: github.com/C3cis/medidor-de-rede/api
+      extra:
+        group-params: true
+    goimports:
+      local-prefixes:
+        - github.com/C3cis/medidor-de-rede/api
