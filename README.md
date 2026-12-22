@@ -4,7 +4,7 @@
 
 Aplicação web que mede a qualidade da conexão entre o navegador e o servidor: download, upload, latência, jitter e perda de pacotes. Explica o resultado em linguagem simples e guarda os testes para relatórios.
 
-Desenvolvi este projeto no meu estágio no CBPF (Centro Brasileiro de Pesquisas Físicas), com a mentoria e a revisão da equipe web.
+Desenvolvi este projeto como bolsista no CBPF (Centro Brasileiro de Pesquisas Físicas), com a mentoria e a revisão da equipe web.
 
 > **Versão de portfólio.** Publicada com autorização. Endereços, faixas de IP e configurações de infraestrutura foram trocados por exemplos, e o histórico interno de commits não foi incluído.
 
